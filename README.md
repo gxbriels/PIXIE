@@ -9,6 +9,32 @@ Através da interceptação transparente via **eBPF**, estabelecemos uma linha d
 
 ---
 
+## 🚀 Quickstart
+
+> Pré-requisitos (KVM/libvirt, `kubectl`, `minikube`, `px` e conta no Pixie/Cosmic): **Passos 1 a 3 e 5 do [`installation.md`](./installation.md)**, para Arch Linux ou Ubuntu.
+
+```bash
+git clone <url-deste-repositorio> && cd PIXIE
+
+# 1. Sobe o testbed: Minikube kvm2 + Flannel, Online Boutique v0.10.7, ajustes para VM de 4 GB
+./testbed/start-testbed.sh
+
+# 2. Implanta o Pixie no cluster (só na primeira vez)
+px deploy --cluster_name=pixie-cluster
+
+# 3. Painel de falhas (terminal) — ou cole o arquivo no Scratch Pad do Cosmic
+px live -f scripts/dashboard_falhas.pxl
+
+# 4. Injeta uma falha, observa no painel e desfaz
+./scripts/falhas.sh latencia currencyservice 300ms 50ms
+./scripts/falhas.sh rede-reset currencyservice
+./scripts/falhas.sh ajuda          # lista os 10 cenários disponíveis
+```
+
+O protocolo completo dos experimentos está no **Passo 10 do `installation.md`**, e os resultados obtidos em **[`resultados/RELATORIO_EXPERIMENTOS.md`](./resultados/RELATORIO_EXPERIMENTOS.md)**.
+
+---
+
 ## 🧠 Arquitetura e Tecnologias Utilizadas
 
 * **eBPF (Extended Berkeley Packet Filter):** Motor tecnológico do laboratório. Permite executar programas verificados em *sandbox* diretamente no kernel do Linux, acoplando sondas dinâmicas (*kprobes* e *uprobes*) às rotinas do subsistema de sockets TCP/UDP. Isso viabiliza a captura de pacotes, métricas de transporte e payloads de aplicação (HTTP/1.1, HTTP/2, gRPC e DNS) com sobrecarga (*overhead*) mínima.
@@ -33,6 +59,22 @@ A coleta de dados e a avaliação experimental dividem-se em quatro eixos fundam
    * **Disponibilidade e demanda:** réplicas zeradas, remoção periódica de pods e aumento da carga do `loadgenerator`.
 
    O efeito de cada falha é medido por um painel PxL próprio (`scripts/dashboard_falhas.pxl`), que gera um ranking de risco por rota, uma série temporal de latência p99 e taxa de erro, a lista dos erros e o fluxo L4 entre os serviços.
+
+---
+
+## 📈 Resultados e Análise (07–08/12/2026)
+
+A coleta completa (protocolo, fontes de dados, lacunas, resultados por cenário e análise) está em **[`resultados/RELATORIO_EXPERIMENTOS.md`](./resultados/RELATORIO_EXPERIMENTOS.md)**. Resumo:
+
+| Falha injetada | Onde o Pixie mostrou | Resultado |
+|---|---|---|
+| +300 ms de rede no `currencyservice` | Latência por rota | `GET /` p50 de 19 ms para ~4 s; zero erros |
+| 20% de perda de pacotes no `cartservice` | p50 × p99 | p50 normal, p99 de 52 ms para 852 ms |
+| `paymentservice` fora do ar | Últimos erros | 100% de erro só no checkout, erro rápido (~14 ms) |
+| `redis-cart` fora do ar | Últimos erros + L4 | 100% de erro em 5 rotas, erro lento (~5,6 s) |
+| Stress de CPU no nó | `kubectl top` + saúde do Pixie | Loja pouco afetada; o próprio Pixie travou |
+| Limite de CPU no `currencyservice` | Kubernetes + latência | 20m: CrashLoop barrado pelo rollout; 50m: p99 de `GET /` ~7 s |
+| Demanda 7,5× maior | Req/s + latência | Zero erros, custo na cauda (p99) |
 
 ---
 
@@ -62,7 +104,9 @@ A coleta de dados e a avaliação experimental dividem-se em quatro eixos fundam
 
 * [`installation.md`](./installation.md): Guia passo a passo completo para provisionamento do ambiente com KVM2, Libvirt, CNI Flannel, Pixie CLI, deploy da Google Online Boutique e execução dos scripts PxL com as respectivas saídas esperadas. Inclui também o protocolo de injeção de falhas (Passo 10), o painel de falhas (Passo 11) e as limitações observadas (Passo 12).
 * `imgs/`: Capturas de tela das execuções no terminal, grafos de serviço e tabelas extraídas da interface web do Pixie.
+* `testbed/`: Configurações prontas para replicar o ambiente: parâmetros (`testbed.env`), script de inicialização (`start-testbed.sh`), manifesto da Boutique fixado em v0.10.7 e perfil do container de injeção de rede.
 * `scripts/falhas.sh`: Script de injeção e reversão de falhas (rede, aplicação, CPU/memória, disponibilidade e carga). Registra cada ação com data e hora em `resultados/experimentos.csv`. Uso: `./scripts/falhas.sh ajuda`.
 * `scripts/dashboard_falhas.pxl`: Painel PxL de falhas com ranking de risco por rota, série temporal de p99/erros, últimos erros, fluxo L4 serviço → serviço e tráfego por pod.
 * `scripts/diag_http.pxl` e `scripts/diag_proc.pxl`: Scripts de diagnóstico da coleta do Pixie (protocolos decodificados e métricas de processo).
-* `resultados/`: Saídas dos experimentos (JSON do painel, `kubectl top` e o registro `experimentos.csv`).
+* `resultados/`: Saídas dos experimentos (JSON do painel, `kubectl top` e o registro `experimentos.csv`) e o documento de **obtenção dos resultados e análise** ([`resultados/RELATORIO_EXPERIMENTOS.md`](./resultados/RELATORIO_EXPERIMENTOS.md)).
+* `imgs/c*_*.png`: Capturas do painel do Pixie durante cada cenário de falha, nomeadas por cenário e fase.

@@ -16,8 +16,8 @@ NS="${NS:-boutique}"
 LOG="${LOG:-$SCRIPT_DIR/../resultados/experimentos.csv}"
 mkdir -p "$(dirname "$LOG")"
 MANIFEST_URL="https://raw.githubusercontent.com/GoogleCloudPlatform/microservices-demo/main/release/kubernetes-manifests.yaml"
-# Se existir uma cópia local do manifesto em scripts/ (recomendado: versão fixa e replicável), usa ela.
-MANIFEST_LOCAL="$SCRIPT_DIR/kubernetes-manifests.yaml"
+# Usa o manifesto fixado em testbed/ (versão replicável); se não existir, baixa do GitHub.
+MANIFEST_LOCAL="$SCRIPT_DIR/../testbed/kubernetes-manifests.yaml"
 MANIFEST="${MANIFEST:-$( [[ -f "$MANIFEST_LOCAL" ]] && echo "$MANIFEST_LOCAL" || echo "$MANIFEST_URL" )}"
 
 # Reservas (requests) reduzidas: necessárias numa VM de 4 GB, senão pods ficam Pending
