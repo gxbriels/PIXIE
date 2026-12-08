@@ -1,0 +1,13 @@
+NAME                                     CPU(cores)   MEMORY(bytes)   
+adservice-8556674976-488wh               6m           95Mi            
+cartservice-5994cf459-xj46h              6m           68Mi            
+checkoutservice-7d49bbcf6d-p6wdt         2m           12Mi            
+currencyservice-65867f8946-4llbv         12m          43Mi            
+emailservice-67f4cf64bd-pnsjh            5m           34Mi            
+frontend-c7c7dcbb-w5s4n                  16m          10Mi            
+loadgenerator-56d8fc9d9c-zfmqc           7m           49Mi            
+paymentservice-84f85dd6f6-qxvxd          2m           25Mi            
+productcatalogservice-c4f777c8-qmf88     9m           8Mi             
+recommendationservice-5db6f498b8-5fcjs   10m          33Mi            
+redis-cart-f8db7bbfd-5mp4l               4m           5Mi             
+shippingservice-76d5cb5d98-wxg66         3m           5Mi             

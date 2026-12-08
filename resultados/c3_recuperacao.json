@@ -1,0 +1,197 @@
+{"_tableName_":"Fluxo_L4_Servicos","origem":"boutique/checkoutservice","destino":"boutique/emailservice","req_bytes_s":0,"resp_bytes_s":0,"conexoes_novas":0}
+{"_tableName_":"Fluxo_L4_Servicos","origem":"boutique/frontend","destino":"boutique/recommendationservice","req_bytes_s":194.46666666666667,"resp_bytes_s":242.8,"conexoes_novas":0}
+{"_tableName_":"Fluxo_L4_Servicos","origem":"boutique/checkoutservice","destino":"boutique/paymentservice","req_bytes_s":0,"resp_bytes_s":0,"conexoes_novas":0}
+{"_tableName_":"Fluxo_L4_Servicos","origem":"boutique/recommendationservice","destino":"boutique/productcatalogservice","req_bytes_s":139.97666666666666,"resp_bytes_s":2519.9466666666667,"conexoes_novas":0}
+{"_tableName_":"Fluxo_L4_Servicos","origem":"boutique/frontend","destino":"boutique/adservice","req_bytes_s":78.10333333333334,"resp_bytes_s":140.36,"conexoes_novas":0}
+{"_tableName_":"Fluxo_L4_Servicos","origem":"boutique/frontend","destino":"boutique/cartservice","req_bytes_s":235.99,"resp_bytes_s":200.96333333333334,"conexoes_novas":0}
+{"_tableName_":"Fluxo_L4_Servicos","origem":"boutique/checkoutservice","destino":"boutique/cartservice","req_bytes_s":0,"resp_bytes_s":0,"conexoes_novas":0}
+{"_tableName_":"Fluxo_L4_Servicos","origem":"boutique/checkoutservice","destino":"boutique/productcatalogservice","req_bytes_s":0,"resp_bytes_s":0,"conexoes_novas":0}
+{"_tableName_":"Fluxo_L4_Servicos","origem":"boutique/checkoutservice","destino":"boutique/shippingservice","req_bytes_s":0,"resp_bytes_s":0,"conexoes_novas":0}
+{"_tableName_":"Fluxo_L4_Servicos","origem":"boutique/cartservice","destino":"boutique/redis-cart","req_bytes_s":298.82,"resp_bytes_s":138.60666666666665,"conexoes_novas":0}
+{"_tableName_":"Fluxo_L4_Servicos","origem":"boutique/frontend","destino":"boutique/checkoutservice","req_bytes_s":0,"resp_bytes_s":0,"conexoes_novas":0}
+{"_tableName_":"Fluxo_L4_Servicos","origem":"boutique/checkoutservice","destino":"boutique/currencyservice","req_bytes_s":0,"resp_bytes_s":0,"conexoes_novas":0}
+{"_tableName_":"Fluxo_L4_Servicos","origem":"boutique/frontend","destino":"boutique/currencyservice","req_bytes_s":520.11,"resp_bytes_s":791.2366666666667,"conexoes_novas":0}
+{"_tableName_":"Fluxo_L4_Servicos","origem":"boutique/frontend","destino":"boutique/shippingservice","req_bytes_s":0,"resp_bytes_s":0,"conexoes_novas":0}
+{"_tableName_":"Fluxo_L4_Servicos","origem":"boutique/frontend","destino":"boutique/productcatalogservice","req_bytes_s":1005.11,"resp_bytes_s":2932.73,"conexoes_novas":0}
+{"_tableName_":"Rede_L4_Pods","pod":"boutique/frontend-c7c7dcbb-w5s4n","rx_mb":2.9715957641601562,"tx_mb":9.023843765258789,"descartes":0,"erros":0}
+{"_tableName_":"Rede_L4_Pods","pod":"boutique/checkoutservice-7d49bbcf6d-p6wdt","rx_mb":0.158782958984375,"tx_mb":0.1544322967529297,"descartes":0,"erros":0}
+{"_tableName_":"Rede_L4_Pods","pod":"boutique/loadgenerator-56d8fc9d9c-zfmqc","rx_mb":6.819356918334961,"tx_mb":0.32762622833251953,"descartes":0,"erros":0}
+{"_tableName_":"Rede_L4_Pods","pod":"boutique/adservice-8556674976-488wh","rx_mb":0.18521499633789062,"tx_mb":0.15087223052978516,"descartes":0,"erros":0}
+{"_tableName_":"Rede_L4_Pods","pod":"boutique/currencyservice-65867f8946-4llbv","rx_mb":0.632756233215332,"tx_mb":0.6643304824829102,"descartes":0,"erros":0}
+{"_tableName_":"Rede_L4_Pods","pod":"boutique/shippingservice-76d5cb5d98-jqjdx","rx_mb":0.18821334838867188,"tx_mb":0.13129901885986328,"descartes":0,"erros":0}
+{"_tableName_":"Rede_L4_Pods","pod":"boutique/emailservice-67f4cf64bd-pnsjh","rx_mb":0.13460159301757812,"tx_mb":0.1036996841430664,"descartes":0,"erros":0}
+{"_tableName_":"Rede_L4_Pods","pod":"boutique/recommendationservice-5db6f498b8-5fcjs","rx_mb":1.1615791320800781,"tx_mb":0.39815330505371094,"descartes":0,"erros":0}
+{"_tableName_":"Rede_L4_Pods","pod":"boutique/productcatalogservice-c4f777c8-6lsgz","rx_mb":1.2070131301879883,"tx_mb":2.429816246032715,"descartes":0,"erros":0}
+{"_tableName_":"Rede_L4_Pods","pod":"boutique/cartservice-5994cf459-xj46h","rx_mb":0.3790426254272461,"tx_mb":0.3685169219970703,"descartes":0,"erros":0}
+{"_tableName_":"Rede_L4_Pods","pod":"boutique/redis-cart-f8db7bbfd-w5p6k","rx_mb":0.20224475860595703,"tx_mb":0.10843086242675781,"descartes":0,"erros":0}
+{"_tableName_":"Rede_L4_Pods","pod":"boutique/paymentservice-84f85dd6f6-llg9n","rx_mb":0.06526756286621094,"tx_mb":0.05117607116699219,"descartes":0,"erros":0}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:21:00-03:00","rota":"POST /cart","requisicoes":3,"erros":0,"taxa_erro_pct":0,"p99_ms":3.084218}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:23:00-03:00","rota":"GET /","requisicoes":4,"erros":0,"taxa_erro_pct":0,"p99_ms":17.465881}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:21:00-03:00","rota":"GET /product/*","requisicoes":14,"erros":0,"taxa_erro_pct":0,"p99_ms":20.891407}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:21:00-03:00","rota":"POST /setCurrency","requisicoes":2,"erros":0,"taxa_erro_pct":0,"p99_ms":0.97273}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:24:20-03:00","rota":"GET /","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":13.402221}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:25:30-03:00","rota":"GET /cart","requisicoes":7,"erros":0,"taxa_erro_pct":0,"p99_ms":15.914588}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:23:50-03:00","rota":"GET /","requisicoes":4,"erros":0,"taxa_erro_pct":0,"p99_ms":22.964296}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:23:30-03:00","rota":"GET /product/*","requisicoes":11,"erros":0,"taxa_erro_pct":0,"p99_ms":16.71216}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:25:30-03:00","rota":"POST /setCurrency","requisicoes":4,"erros":0,"taxa_erro_pct":0,"p99_ms":2.62494}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:23:40-03:00","rota":"POST /cart","requisicoes":5,"erros":0,"taxa_erro_pct":0,"p99_ms":3.163306}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:21:30-03:00","rota":"GET /product/*","requisicoes":7,"erros":0,"taxa_erro_pct":0,"p99_ms":24.690018}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:21:00-03:00","rota":"GET /","requisicoes":3,"erros":0,"taxa_erro_pct":0,"p99_ms":23.948457}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:21:50-03:00","rota":"GET /cart","requisicoes":5,"erros":0,"taxa_erro_pct":0,"p99_ms":21.958713}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:24:20-03:00","rota":"POST /cart","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":3.101948}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:24:50-03:00","rota":"POST /cart","requisicoes":3,"erros":0,"taxa_erro_pct":0,"p99_ms":2.318604}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:24:30-03:00","rota":"POST /cart","requisicoes":3,"erros":0,"taxa_erro_pct":0,"p99_ms":2.873993}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:21:30-03:00","rota":"GET /","requisicoes":3,"erros":0,"taxa_erro_pct":0,"p99_ms":21.489989}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:23:30-03:00","rota":"POST /setCurrency","requisicoes":4,"erros":0,"taxa_erro_pct":0,"p99_ms":0.87644}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:24:00-03:00","rota":"GET /cart","requisicoes":6,"erros":0,"taxa_erro_pct":0,"p99_ms":19.851374}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:22:20-03:00","rota":"POST /setCurrency","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":0.768066}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:24:50-03:00","rota":"GET /product/*","requisicoes":10,"erros":0,"taxa_erro_pct":0,"p99_ms":31.271081}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:21:20-03:00","rota":"POST /cart","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":2.303807}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:21:10-03:00","rota":"GET /cart","requisicoes":5,"erros":0,"taxa_erro_pct":0,"p99_ms":17.948605}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:21:40-03:00","rota":"GET /cart","requisicoes":5,"erros":0,"taxa_erro_pct":0,"p99_ms":17.440325}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:24:10-03:00","rota":"GET /product/*","requisicoes":10,"erros":0,"taxa_erro_pct":0,"p99_ms":15.955129}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:25:20-03:00","rota":"POST /setCurrency","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":2.617024}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:25:30-03:00","rota":"POST /cart/checkout","requisicoes":2,"erros":0,"taxa_erro_pct":0,"p99_ms":46.399812}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:22:40-03:00","rota":"POST /setCurrency","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":1.214895}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:23:20-03:00","rota":"GET /product/*","requisicoes":8,"erros":0,"taxa_erro_pct":0,"p99_ms":66.480849}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:22:00-03:00","rota":"POST /setCurrency","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":3.061673}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:22:20-03:00","rota":"GET /product/*","requisicoes":15,"erros":0,"taxa_erro_pct":0,"p99_ms":18.036495}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:24:40-03:00","rota":"POST /setCurrency","requisicoes":4,"erros":0,"taxa_erro_pct":0,"p99_ms":1.387489}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:24:30-03:00","rota":"GET /","requisicoes":4,"erros":0,"taxa_erro_pct":0,"p99_ms":100.575694}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:24:10-03:00","rota":"POST /setCurrency","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":1.42404}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:24:50-03:00","rota":"GET /cart","requisicoes":9,"erros":0,"taxa_erro_pct":0,"p99_ms":21.000481}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:25:00-03:00","rota":"GET /cart","requisicoes":8,"erros":0,"taxa_erro_pct":0,"p99_ms":20.555325}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:23:40-03:00","rota":"GET /","requisicoes":2,"erros":0,"taxa_erro_pct":0,"p99_ms":21.381915}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:23:30-03:00","rota":"POST /cart","requisicoes":3,"erros":0,"taxa_erro_pct":0,"p99_ms":2.651393}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:21:40-03:00","rota":"POST /cart","requisicoes":5,"erros":0,"taxa_erro_pct":0,"p99_ms":4.166302}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:24:50-03:00","rota":"GET /","requisicoes":2,"erros":0,"taxa_erro_pct":0,"p99_ms":18.920506}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:25:20-03:00","rota":"GET /","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":17.003676}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:20:50-03:00","rota":"GET /product/*","requisicoes":9,"erros":0,"taxa_erro_pct":0,"p99_ms":18.883752}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:25:30-03:00","rota":"GET /product/*","requisicoes":11,"erros":0,"taxa_erro_pct":0,"p99_ms":20.161333}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:25:40-03:00","rota":"POST /cart/checkout","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":24.891398}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:21:10-03:00","rota":"GET /","requisicoes":2,"erros":0,"taxa_erro_pct":0,"p99_ms":19.577112}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:22:30-03:00","rota":"GET /product/*","requisicoes":15,"erros":0,"taxa_erro_pct":0,"p99_ms":23.82303}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:22:40-03:00","rota":"POST /cart","requisicoes":4,"erros":0,"taxa_erro_pct":0,"p99_ms":3.304893}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:23:30-03:00","rota":"GET /","requisicoes":4,"erros":0,"taxa_erro_pct":0,"p99_ms":18.433243}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:24:20-03:00","rota":"GET /cart","requisicoes":4,"erros":0,"taxa_erro_pct":0,"p99_ms":23.011172}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:25:20-03:00","rota":"GET /product/*","requisicoes":14,"erros":0,"taxa_erro_pct":0,"p99_ms":32.846549}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:25:40-03:00","rota":"POST /cart","requisicoes":2,"erros":0,"taxa_erro_pct":0,"p99_ms":3.149822}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:25:10-03:00","rota":"POST /cart/checkout","requisicoes":3,"erros":0,"taxa_erro_pct":0,"p99_ms":72.740467}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:22:20-03:00","rota":"POST /cart/checkout","requisicoes":3,"erros":0,"taxa_erro_pct":0,"p99_ms":27.201877}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:22:30-03:00","rota":"POST /setCurrency","requisicoes":2,"erros":0,"taxa_erro_pct":0,"p99_ms":1.838785}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:24:40-03:00","rota":"GET /product/*","requisicoes":10,"erros":0,"taxa_erro_pct":0,"p99_ms":20.01521}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:25:10-03:00","rota":"GET /","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":53.295836}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:23:40-03:00","rota":"GET /cart","requisicoes":11,"erros":0,"taxa_erro_pct":0,"p99_ms":15.171945}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:21:30-03:00","rota":"POST /cart/checkout","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":28.105848}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:22:30-03:00","rota":"POST /cart/checkout","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":19.239531}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:21:10-03:00","rota":"GET /product/*","requisicoes":14,"erros":0,"taxa_erro_pct":0,"p99_ms":21.996379}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:24:00-03:00","rota":"POST /cart","requisicoes":2,"erros":0,"taxa_erro_pct":0,"p99_ms":3.241223}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:22:40-03:00","rota":"GET /product/*","requisicoes":14,"erros":0,"taxa_erro_pct":0,"p99_ms":19.312828}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:22:40-03:00","rota":"GET /cart","requisicoes":7,"erros":0,"taxa_erro_pct":0,"p99_ms":18.362573}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:21:30-03:00","rota":"POST /cart","requisicoes":2,"erros":0,"taxa_erro_pct":0,"p99_ms":7.770968}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:22:10-03:00","rota":"POST /setCurrency","requisicoes":4,"erros":0,"taxa_erro_pct":0,"p99_ms":2.278632}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:23:20-03:00","rota":"POST /setCurrency","requisicoes":2,"erros":0,"taxa_erro_pct":0,"p99_ms":2.225176}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:23:20-03:00","rota":"POST /cart/checkout","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":37.616966}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:25:10-03:00","rota":"POST /cart","requisicoes":6,"erros":0,"taxa_erro_pct":0,"p99_ms":3.831744}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:25:30-03:00","rota":"POST /cart","requisicoes":4,"erros":0,"taxa_erro_pct":0,"p99_ms":3.767866}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:25:50-03:00","rota":"POST /cart","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":3.900263}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:21:00-03:00","rota":"GET /cart","requisicoes":4,"erros":0,"taxa_erro_pct":0,"p99_ms":18.684605}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:21:10-03:00","rota":"POST /cart","requisicoes":2,"erros":0,"taxa_erro_pct":0,"p99_ms":2.893361}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:22:10-03:00","rota":"POST /cart","requisicoes":4,"erros":0,"taxa_erro_pct":0,"p99_ms":3.021904}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:22:20-03:00","rota":"GET /cart","requisicoes":7,"erros":0,"taxa_erro_pct":0,"p99_ms":21.462619}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:22:00-03:00","rota":"GET /cart","requisicoes":5,"erros":0,"taxa_erro_pct":0,"p99_ms":18.15853}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:22:30-03:00","rota":"GET /cart","requisicoes":6,"erros":0,"taxa_erro_pct":0,"p99_ms":18.514555}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:22:40-03:00","rota":"GET /","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":17.16325}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:23:20-03:00","rota":"GET /","requisicoes":2,"erros":0,"taxa_erro_pct":0,"p99_ms":20.177297}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:25:40-03:00","rota":"GET /cart","requisicoes":3,"erros":0,"taxa_erro_pct":0,"p99_ms":17.859762}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:22:10-03:00","rota":"GET /","requisicoes":6,"erros":0,"taxa_erro_pct":0,"p99_ms":170.898706}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:24:40-03:00","rota":"GET /","requisicoes":6,"erros":0,"taxa_erro_pct":0,"p99_ms":20.232969}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:25:20-03:00","rota":"POST /cart","requisicoes":3,"erros":0,"taxa_erro_pct":0,"p99_ms":2.751925}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:25:50-03:00","rota":"GET /product/*","requisicoes":5,"erros":0,"taxa_erro_pct":0,"p99_ms":16.223157}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:24:30-03:00","rota":"POST /setCurrency","requisicoes":2,"erros":0,"taxa_erro_pct":0,"p99_ms":1.264273}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:21:20-03:00","rota":"GET /cart","requisicoes":3,"erros":0,"taxa_erro_pct":0,"p99_ms":15.302559}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:22:20-03:00","rota":"POST /cart","requisicoes":4,"erros":0,"taxa_erro_pct":0,"p99_ms":2.518743}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:23:50-03:00","rota":"POST /setCurrency","requisicoes":3,"erros":0,"taxa_erro_pct":0,"p99_ms":1.50945}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:21:30-03:00","rota":"POST /setCurrency","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":1.206201}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:24:00-03:00","rota":"POST /setCurrency","requisicoes":2,"erros":0,"taxa_erro_pct":0,"p99_ms":1.796433}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:20:50-03:00","rota":"POST /cart/checkout","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":13.936628}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:23:50-03:00","rota":"GET /product/*","requisicoes":12,"erros":0,"taxa_erro_pct":0,"p99_ms":19.052782}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:22:00-03:00","rota":"POST /cart","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":3.584616}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:22:00-03:00","rota":"GET /product/*","requisicoes":9,"erros":0,"taxa_erro_pct":0,"p99_ms":20.149916}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:25:10-03:00","rota":"GET /product/*","requisicoes":15,"erros":0,"taxa_erro_pct":0,"p99_ms":21.568511}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:23:10-03:00","rota":"POST /setCurrency","requisicoes":2,"erros":0,"taxa_erro_pct":0,"p99_ms":2.85}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:21:20-03:00","rota":"GET /","requisicoes":2,"erros":0,"taxa_erro_pct":0,"p99_ms":23.852448}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:24:30-03:00","rota":"GET /cart","requisicoes":5,"erros":0,"taxa_erro_pct":0,"p99_ms":12.35986}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:23:20-03:00","rota":"GET /cart","requisicoes":8,"erros":0,"taxa_erro_pct":0,"p99_ms":20.577163}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:25:10-03:00","rota":"GET /cart","requisicoes":7,"erros":0,"taxa_erro_pct":0,"p99_ms":31.691765}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:20:50-03:00","rota":"POST /setCurrency","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":1.865471}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:22:10-03:00","rota":"GET /product/*","requisicoes":13,"erros":0,"taxa_erro_pct":0,"p99_ms":20.311831}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:22:50-03:00","rota":"GET /product/*","requisicoes":10,"erros":0,"taxa_erro_pct":0,"p99_ms":18.153055}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:23:00-03:00","rota":"GET /product/*","requisicoes":12,"erros":0,"taxa_erro_pct":0,"p99_ms":28.434482}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:21:50-03:00","rota":"POST /cart","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":4.072999}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:25:40-03:00","rota":"GET /product/*","requisicoes":11,"erros":0,"taxa_erro_pct":0,"p99_ms":72.004935}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:22:10-03:00","rota":"GET /cart","requisicoes":6,"erros":0,"taxa_erro_pct":0,"p99_ms":20.724565}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:23:00-03:00","rota":"POST /setCurrency","requisicoes":2,"erros":0,"taxa_erro_pct":0,"p99_ms":1.302459}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:24:40-03:00","rota":"GET /cart","requisicoes":6,"erros":0,"taxa_erro_pct":0,"p99_ms":16.229155}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:22:20-03:00","rota":"GET /","requisicoes":2,"erros":0,"taxa_erro_pct":0,"p99_ms":23.842563}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:24:10-03:00","rota":"POST /cart/checkout","requisicoes":2,"erros":0,"taxa_erro_pct":0,"p99_ms":23.818495}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:21:40-03:00","rota":"GET /","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":16.25223}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:25:30-03:00","rota":"GET /","requisicoes":4,"erros":0,"taxa_erro_pct":0,"p99_ms":25.666147}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:21:50-03:00","rota":"GET /","requisicoes":2,"erros":0,"taxa_erro_pct":0,"p99_ms":22.51306}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:20:50-03:00","rota":"GET /","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":11.192893}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:24:00-03:00","rota":"GET /","requisicoes":5,"erros":0,"taxa_erro_pct":0,"p99_ms":21.195434}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:23:30-03:00","rota":"GET /cart","requisicoes":6,"erros":0,"taxa_erro_pct":0,"p99_ms":13.134845}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:20:50-03:00","rota":"GET /cart","requisicoes":4,"erros":0,"taxa_erro_pct":0,"p99_ms":17.673211}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:22:30-03:00","rota":"POST /cart","requisicoes":3,"erros":0,"taxa_erro_pct":0,"p99_ms":4.817486}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:25:40-03:00","rota":"POST /setCurrency","requisicoes":3,"erros":0,"taxa_erro_pct":0,"p99_ms":1.834877}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:23:00-03:00","rota":"POST /cart","requisicoes":2,"erros":0,"taxa_erro_pct":0,"p99_ms":2.906231}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:25:00-03:00","rota":"POST /cart","requisicoes":3,"erros":0,"taxa_erro_pct":0,"p99_ms":3.183931}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:24:10-03:00","rota":"GET /","requisicoes":2,"erros":0,"taxa_erro_pct":0,"p99_ms":16.132909}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:22:10-03:00","rota":"POST /cart/checkout","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":35.356082}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:25:00-03:00","rota":"POST /setCurrency","requisicoes":3,"erros":0,"taxa_erro_pct":0,"p99_ms":0.842953}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:23:10-03:00","rota":"GET /product/*","requisicoes":11,"erros":0,"taxa_erro_pct":0,"p99_ms":24.132761}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:21:10-03:00","rota":"POST /setCurrency","requisicoes":2,"erros":0,"taxa_erro_pct":0,"p99_ms":2.575086}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:25:00-03:00","rota":"GET /product/*","requisicoes":11,"erros":0,"taxa_erro_pct":0,"p99_ms":21.512105}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:24:10-03:00","rota":"POST /cart","requisicoes":4,"erros":0,"taxa_erro_pct":0,"p99_ms":3.460906}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:20:50-03:00","rota":"POST /cart","requisicoes":3,"erros":0,"taxa_erro_pct":0,"p99_ms":2.124975}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:24:20-03:00","rota":"GET /product/*","requisicoes":14,"erros":0,"taxa_erro_pct":0,"p99_ms":22.646108}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:21:20-03:00","rota":"POST /setCurrency","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":3.208238}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:21:40-03:00","rota":"GET /product/*","requisicoes":16,"erros":0,"taxa_erro_pct":0,"p99_ms":21.630756}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:22:40-03:00","rota":"POST /cart/checkout","requisicoes":2,"erros":0,"taxa_erro_pct":0,"p99_ms":26.505459}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:23:40-03:00","rota":"POST /cart/checkout","requisicoes":3,"erros":0,"taxa_erro_pct":0,"p99_ms":31.355084}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:23:20-03:00","rota":"POST /cart","requisicoes":3,"erros":0,"taxa_erro_pct":0,"p99_ms":3.19975}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:23:40-03:00","rota":"GET /product/*","requisicoes":9,"erros":0,"taxa_erro_pct":0,"p99_ms":18.551824}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:24:40-03:00","rota":"POST /cart","requisicoes":3,"erros":0,"taxa_erro_pct":0,"p99_ms":2.683054}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:24:30-03:00","rota":"GET /product/*","requisicoes":10,"erros":0,"taxa_erro_pct":0,"p99_ms":28.243289}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:25:40-03:00","rota":"GET /","requisicoes":6,"erros":0,"taxa_erro_pct":0,"p99_ms":34.978731}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:21:30-03:00","rota":"GET /cart","requisicoes":7,"erros":0,"taxa_erro_pct":0,"p99_ms":22.572988}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:22:50-03:00","rota":"GET /cart","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":20.309325}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:24:00-03:00","rota":"GET /product/*","requisicoes":10,"erros":0,"taxa_erro_pct":0,"p99_ms":17.393351}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:23:50-03:00","rota":"POST /cart","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":4.356249}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:21:00-03:00","rota":"POST /cart/checkout","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":75.728234}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:23:10-03:00","rota":"POST /cart","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":3.048713}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:21:20-03:00","rota":"GET /product/*","requisicoes":11,"erros":0,"taxa_erro_pct":0,"p99_ms":65.637124}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:23:10-03:00","rota":"GET /cart","requisicoes":6,"erros":0,"taxa_erro_pct":0,"p99_ms":19.922926}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:23:10-03:00","rota":"GET /","requisicoes":2,"erros":0,"taxa_erro_pct":0,"p99_ms":15.265306}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:22:30-03:00","rota":"GET /","requisicoes":2,"erros":0,"taxa_erro_pct":0,"p99_ms":21.321472}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:24:50-03:00","rota":"POST /cart/checkout","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":30.779253}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:23:50-03:00","rota":"GET /cart","requisicoes":6,"erros":0,"taxa_erro_pct":0,"p99_ms":14.358531}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:24:50-03:00","rota":"POST /setCurrency","requisicoes":2,"erros":0,"taxa_erro_pct":0,"p99_ms":1.239809}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:23:40-03:00","rota":"POST /setCurrency","requisicoes":2,"erros":0,"taxa_erro_pct":0,"p99_ms":2.087923}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:25:00-03:00","rota":"GET /","requisicoes":5,"erros":0,"taxa_erro_pct":0,"p99_ms":18.850945}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:24:10-03:00","rota":"GET /cart","requisicoes":8,"erros":0,"taxa_erro_pct":0,"p99_ms":23.183794}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:21:40-03:00","rota":"POST /setCurrency","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":5.284992}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:22:00-03:00","rota":"GET /","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":25.214866}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:25:20-03:00","rota":"GET /cart","requisicoes":8,"erros":0,"taxa_erro_pct":0,"p99_ms":20.888088}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:25:50-03:00","rota":"GET /cart","requisicoes":2,"erros":0,"taxa_erro_pct":0,"p99_ms":19.843176}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:23:30-03:00","rota":"POST /cart/checkout","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":28.579222}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:22:50-03:00","rota":"POST /setCurrency","requisicoes":3,"erros":0,"taxa_erro_pct":0,"p99_ms":2.731677}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:23:00-03:00","rota":"GET /cart","requisicoes":6,"erros":0,"taxa_erro_pct":0,"p99_ms":21.137556}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:21:50-03:00","rota":"GET /product/*","requisicoes":10,"erros":0,"taxa_erro_pct":0,"p99_ms":22.589044}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:22:50-03:00","rota":"GET /","requisicoes":6,"erros":0,"taxa_erro_pct":0,"p99_ms":20.612168}
+{"_tableName_":"Ranking_Rotas_Frontend","rota":"GET /product/*","score_risco":3.584287607000003,"requisicoes":351,"rps":1.17,"erros":0,"taxa_erro_pct":0,"p50_ms":14.359429,"p90_ms":18.96343180000001,"p99_ms":35.84287607000003}
+{"_tableName_":"Ranking_Rotas_Frontend","rota":"POST /cart/checkout","score_risco":7.5728234,"requisicoes":24,"rps":0.08,"erros":0,"taxa_erro_pct":0,"p50_ms":25.0967355,"p90_ms":49.033877500000045,"p99_ms":75.728234}
+{"_tableName_":"Ranking_Rotas_Frontend","rota":"GET /cart","score_risco":2.4335585469999996,"requisicoes":181,"rps":0.6033333333333334,"erros":0,"taxa_erro_pct":0,"p50_ms":12.86999,"p90_ms":20.161287,"p99_ms":24.335585469999995}
+{"_tableName_":"Ranking_Rotas_Frontend","rota":"GET /","score_risco":14.487919155999966,"requisicoes":87,"rps":0.29,"erros":0,"taxa_erro_pct":0,"p50_ms":16.597248,"p90_ms":23.9292552,"p99_ms":144.87919155999967}
+{"_tableName_":"Ranking_Rotas_Frontend","rota":"POST /cart","score_risco":0.6796318940000006,"requisicoes":83,"rps":0.27666666666666667,"erros":0,"taxa_erro_pct":0,"p50_ms":2.402321,"p90_ms":3.6212660000000008,"p99_ms":6.796318940000005}
+{"_tableName_":"Ranking_Rotas_Frontend","rota":"POST /setCurrency","score_risco":0.513961922,"requisicoes":57,"rps":0.19,"erros":0,"taxa_erro_pct":0,"p50_ms":1.214895,"p90_ms":2.6233568,"p99_ms":5.13961922}

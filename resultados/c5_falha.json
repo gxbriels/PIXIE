@@ -1,0 +1,347 @@
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:37:44.549794821-03:00","rota":"GET /product/*","req_path":"/product/9SIQT8TOJO","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5228.189466}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:37:45.547529927-03:00","rota":"GET /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5585.007011}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:37:45.547567133-03:00","rota":"GET /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5662.643451}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:37:45.548524703-03:00","rota":"GET /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5373.128623}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:37:47.549282019-03:00","rota":"GET /product/*","req_path":"/product/1YMWWN1N4O","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5146.385799}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:37:48.549070825-03:00","rota":"GET /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5330.052017}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:37:51.550630514-03:00","rota":"GET /product/*","req_path":"/product/L9ECAV7KIM","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5987.28047}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:37:51.550689169-03:00","rota":"GET /product/*","req_path":"/product/OLJCESPC7Z","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5163.620987}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:37:52.548148231-03:00","rota":"GET /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5099.561189}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:37:54.547825468-03:00","rota":"GET /product/*","req_path":"/product/9SIQT8TOJO","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5322.327791}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:37:56.553492669-03:00","rota":"GET /product/*","req_path":"/product/0PUK6V6EV0","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5276.027888}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:37:57.547516316-03:00","rota":"GET /product/*","req_path":"/product/LS4PSXUNUM","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5100.5079}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:37:58.547899879-03:00","rota":"GET /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5394.767785}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:37:59.548369814-03:00","rota":"GET /product/*","req_path":"/product/2ZYFJ3GM2N","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5697.484964}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:37:59.548370792-03:00","rota":"GET /product/*","req_path":"/product/L9ECAV7KIM","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5175.035676}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:00.547048565-03:00","rota":"GET /product/*","req_path":"/product/L9ECAV7KIM","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5450.121496}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:00.547048567-03:00","rota":"GET /product/*","req_path":"/product/9SIQT8TOJO","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5058.426136}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:01.547145171-03:00","rota":"GET /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5600.188691}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:02.548371658-03:00","rota":"GET /product/*","req_path":"/product/LS4PSXUNUM","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5814.326955}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:05.548095306-03:00","rota":"POST /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5998.580679}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:06.547967155-03:00","rota":"GET /product/*","req_path":"/product/9SIQT8TOJO","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5749.023013}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:07.5481079-03:00","rota":"GET /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5633.177333}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:08.548775015-03:00","rota":"POST /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5999.726286}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:08.54877502-03:00","rota":"GET /product/*","req_path":"/product/L9ECAV7KIM","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5735.995839}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:10.551470459-03:00","rota":"GET /product/*","req_path":"/product/OLJCESPC7Z","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5034.715774}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:10.551546654-03:00","rota":"GET /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5771.141769}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:12.547609892-03:00","rota":"POST /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5999.045651}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:13.547118841-03:00","rota":"GET /product/*","req_path":"/product/1YMWWN1N4O","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5888.032944}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:13.549533112-03:00","rota":"GET /product/*","req_path":"/product/LS4PSXUNUM","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5982.247947}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:14.546821537-03:00","rota":"GET /product/*","req_path":"/product/9SIQT8TOJO","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5423.071908}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:15.547365289-03:00","rota":"GET /product/*","req_path":"/product/OLJCESPC7Z","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5752.979786}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:17.552426827-03:00","rota":"GET /product/*","req_path":"/product/OLJCESPC7Z","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5276.610204}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:18.554453259-03:00","rota":"POST /cart/checkout","req_path":"/cart/checkout","resp_status":500,"resp_message":"Internal Server Error","latency_ms":6002.240195}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:20.549779675-03:00","rota":"GET /product/*","req_path":"/product/L9ECAV7KIM","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5356.97291}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:20.550356423-03:00","rota":"GET /product/*","req_path":"/product/9SIQT8TOJO","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5736.499013}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:21.547848653-03:00","rota":"GET /product/*","req_path":"/product/L9ECAV7KIM","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5204.065229}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:21.550887262-03:00","rota":"GET /product/*","req_path":"/product/0PUK6V6EV0","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5485.379008}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:22.547634963-03:00","rota":"GET /product/*","req_path":"/product/9SIQT8TOJO","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5829.893314}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:23.54742823-03:00","rota":"GET /product/*","req_path":"/product/1YMWWN1N4O","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5636.013762}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:24.551201729-03:00","rota":"GET /product/*","req_path":"/product/9SIQT8TOJO","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5565.2676}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:27.548437045-03:00","rota":"GET /product/*","req_path":"/product/1YMWWN1N4O","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5704.559888}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:28.5473914-03:00","rota":"GET /product/*","req_path":"/product/OLJCESPC7Z","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5027.681411}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:28.547509412-03:00","rota":"GET /product/*","req_path":"/product/LS4PSXUNUM","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5433.789633}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:29.550182937-03:00","rota":"GET /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5446.077988}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:29.550393301-03:00","rota":"GET /product/*","req_path":"/product/L9ECAV7KIM","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5851.93894}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:29.557797918-03:00","rota":"GET /product/*","req_path":"/product/66VCHSJNUP","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5649.450649}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:30.546991637-03:00","rota":"GET /product/*","req_path":"/product/OLJCESPC7Z","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5259.499751}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:32.547477286-03:00","rota":"GET /","req_path":"/","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5899.361621}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:32.547514118-03:00","rota":"GET /product/*","req_path":"/product/66VCHSJNUP","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5607.14408}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:35.549631456-03:00","rota":"GET /product/*","req_path":"/product/9SIQT8TOJO","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5635.318874}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:38.565665013-03:00","rota":"GET /","req_path":"/","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5404.889506}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:38.5658336-03:00","rota":"GET /product/*","req_path":"/product/2ZYFJ3GM2N","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5088.005142}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:39.548590608-03:00","rota":"GET /product/*","req_path":"/product/9SIQT8TOJO","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5200.875834}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:40.546141705-03:00","rota":"GET /product/*","req_path":"/product/LS4PSXUNUM","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5449.462416}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:40.546141745-03:00","rota":"GET /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5297.567946}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:42.546858072-03:00","rota":"GET /product/*","req_path":"/product/2ZYFJ3GM2N","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5582.194813}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:43.54724857-03:00","rota":"GET /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5629.92356}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:43.553615666-03:00","rota":"GET /product/*","req_path":"/product/6E92ZMYYFZ","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5241.796011}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:45.546398629-03:00","rota":"GET /product/*","req_path":"/product/LS4PSXUNUM","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5949.923494}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:46.547567012-03:00","rota":"GET /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5961.041617}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:46.548487608-03:00","rota":"GET /product/*","req_path":"/product/6E92ZMYYFZ","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5810.818369}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:49.564611237-03:00","rota":"POST /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":6009.148192}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:49.564611315-03:00","rota":"GET /","req_path":"/","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5389.204736}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:50.546820796-03:00","rota":"GET /product/*","req_path":"/product/66VCHSJNUP","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5075.163304}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:51.546727834-03:00","rota":"GET /product/*","req_path":"/product/LS4PSXUNUM","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5617.629842}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:52.551852937-03:00","rota":"GET /","req_path":"/","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5721.664739}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:55.549264393-03:00","rota":"GET /product/*","req_path":"/product/2ZYFJ3GM2N","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5776.405948}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:55.549296007-03:00","rota":"GET /","req_path":"/","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5956.669806}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:56.547220829-03:00","rota":"GET /","req_path":"/","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5945.104506}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:57.547295878-03:00","rota":"GET /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5278.409716}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:38:57.547494067-03:00","rota":"GET /product/*","req_path":"/product/LS4PSXUNUM","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5874.747273}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:01.559297031-03:00","rota":"GET /product/*","req_path":"/product/2ZYFJ3GM2N","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5392.463472}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:02.546835491-03:00","rota":"GET /product/*","req_path":"/product/LS4PSXUNUM","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5703.430961}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:02.547129022-03:00","rota":"GET /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5112.9433}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:04.548087987-03:00","rota":"GET /product/*","req_path":"/product/2ZYFJ3GM2N","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5960.21267}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:04.548088057-03:00","rota":"GET /product/*","req_path":"/product/LS4PSXUNUM","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5851.130377}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:04.548235621-03:00","rota":"GET /product/*","req_path":"/product/L9ECAV7KIM","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5057.728721}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:06.554171192-03:00","rota":"GET /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5542.914551}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:06.554241667-03:00","rota":"GET /product/*","req_path":"/product/L9ECAV7KIM","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5241.715291}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:07.547525844-03:00","rota":"GET /product/*","req_path":"/product/2ZYFJ3GM2N","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5948.437728}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:08.548472754-03:00","rota":"POST /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5999.846095}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:09.547913883-03:00","rota":"GET /product/*","req_path":"/product/OLJCESPC7Z","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5705.250066}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:12.549607518-03:00","rota":"GET /product/*","req_path":"/product/0PUK6V6EV0","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5910.280626}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:12.549729176-03:00","rota":"GET /","req_path":"/","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5985.03872}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:15.547159313-03:00","rota":"POST /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5998.15011}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:15.547884368-03:00","rota":"GET /product/*","req_path":"/product/6E92ZMYYFZ","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5544.15705}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:16.549531544-03:00","rota":"GET /product/*","req_path":"/product/LS4PSXUNUM","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5971.507157}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:16.54987185-03:00","rota":"GET /product/*","req_path":"/product/6E92ZMYYFZ","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5258.780584}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:16.550090061-03:00","rota":"GET /product/*","req_path":"/product/OLJCESPC7Z","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5198.988496}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:18.55167616-03:00","rota":"GET /","req_path":"/","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5499.948637}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:20.5528313-03:00","rota":"GET /product/*","req_path":"/product/OLJCESPC7Z","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5705.846179}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:23.550759223-03:00","rota":"GET /product/*","req_path":"/product/OLJCESPC7Z","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5407.006797}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:23.550969504-03:00","rota":"GET /product/*","req_path":"/product/66VCHSJNUP","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5551.157296}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:26.550812228-03:00","rota":"GET /","req_path":"/","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5689.652733}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:27.546738127-03:00","rota":"GET /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5480.869965}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:27.546769721-03:00","rota":"GET /product/*","req_path":"/product/9SIQT8TOJO","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5650.535236}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:28.547500635-03:00","rota":"GET /product/*","req_path":"/product/1YMWWN1N4O","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5946.475457}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:28.547727729-03:00","rota":"GET /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5570.767424}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:29.549325806-03:00","rota":"GET /product/*","req_path":"/product/2ZYFJ3GM2N","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5327.364654}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:30.54771826-03:00","rota":"GET /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5988.076358}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:31.547755185-03:00","rota":"GET /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5307.154867}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:32.546512992-03:00","rota":"GET /product/*","req_path":"/product/66VCHSJNUP","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5975.860703}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:38.552764881-03:00","rota":"GET /product/*","req_path":"/product/2ZYFJ3GM2N","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5855.269361}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:38.55318007-03:00","rota":"GET /product/*","req_path":"/product/6E92ZMYYFZ","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5768.635221}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:39.549292198-03:00","rota":"GET /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5499.880355}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:40.547593256-03:00","rota":"GET /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5085.187145}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:40.54777926-03:00","rota":"GET /product/*","req_path":"/product/0PUK6V6EV0","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5809.490549}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:40.547794222-03:00","rota":"GET /product/*","req_path":"/product/LS4PSXUNUM","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5985.775014}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:40.547974032-03:00","rota":"GET /","req_path":"/","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5448.225998}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:42.549322294-03:00","rota":"GET /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5661.93188}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:45.548503894-03:00","rota":"GET /product/*","req_path":"/product/6E92ZMYYFZ","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5382.462496}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:47.549456551-03:00","rota":"GET /product/*","req_path":"/product/66VCHSJNUP","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5245.375468}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:49.552263332-03:00","rota":"GET /product/*","req_path":"/product/L9ECAV7KIM","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5819.36789}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:49.552304024-03:00","rota":"GET /product/*","req_path":"/product/66VCHSJNUP","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5185.96354}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:51.549263076-03:00","rota":"GET /product/*","req_path":"/product/9SIQT8TOJO","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5406.128958}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:52.549116466-03:00","rota":"GET /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5514.454136}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:53.548230457-03:00","rota":"GET /product/*","req_path":"/product/LS4PSXUNUM","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5760.102494}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:53.548415455-03:00","rota":"GET /product/*","req_path":"/product/L9ECAV7KIM","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5470.539598}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:53.548519415-03:00","rota":"GET /product/*","req_path":"/product/6E92ZMYYFZ","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5088.588127}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:53.549468676-03:00","rota":"POST /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5997.233945}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:54.54712784-03:00","rota":"GET /","req_path":"/","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5521.433728}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:39:55.547556631-03:00","rota":"GET /product/*","req_path":"/product/1YMWWN1N4O","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5771.638891}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:00.550882328-03:00","rota":"GET /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5688.423132}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:01.551130282-03:00","rota":"GET /product/*","req_path":"/product/LS4PSXUNUM","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5664.642599}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:01.551155833-03:00","rota":"POST /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":6002.758215}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:01.551950738-03:00","rota":"GET /product/*","req_path":"/product/LS4PSXUNUM","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5097.327539}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:02.551582453-03:00","rota":"GET /product/*","req_path":"/product/6E92ZMYYFZ","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5601.893386}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:02.551619579-03:00","rota":"GET /product/*","req_path":"/product/1YMWWN1N4O","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5753.596685}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:04.548717723-03:00","rota":"GET /product/*","req_path":"/product/0PUK6V6EV0","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5247.322318}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:05.54755614-03:00","rota":"GET /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5135.190075}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:07.548875439-03:00","rota":"GET /product/*","req_path":"/product/1YMWWN1N4O","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5082.115676}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:07.549581886-03:00","rota":"GET /product/*","req_path":"/product/6E92ZMYYFZ","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5076.945391}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:07.551535989-03:00","rota":"POST /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5997.576479}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:08.554212615-03:00","rota":"POST /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":6001.490062}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:10.548774946-03:00","rota":"POST /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5998.272156}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:10.548810417-03:00","rota":"GET /product/*","req_path":"/product/6E92ZMYYFZ","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5850.205817}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:12.550554121-03:00","rota":"GET /product/*","req_path":"/product/66VCHSJNUP","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5088.970095}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:14.55137153-03:00","rota":"GET /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5286.274799}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:15.547096525-03:00","rota":"GET /","req_path":"/","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5721.89136}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:16.550701074-03:00","rota":"GET /","req_path":"/","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5955.434884}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:16.550701497-03:00","rota":"POST /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5998.869763}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:16.551225646-03:00","rota":"GET /product/*","req_path":"/product/L9ECAV7KIM","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5106.766821}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:16.552444962-03:00","rota":"POST /cart/checkout","req_path":"/cart/checkout","resp_status":500,"resp_message":"Internal Server Error","latency_ms":6001.489379}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:18.552832594-03:00","rota":"GET /product/*","req_path":"/product/OLJCESPC7Z","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5879.16447}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:18.552832693-03:00","rota":"POST /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":6001.361289}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:20.547725666-03:00","rota":"GET /product/*","req_path":"/product/1YMWWN1N4O","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5227.555324}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:21.547589577-03:00","rota":"GET /product/*","req_path":"/product/0PUK6V6EV0","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5445.756364}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:23.54771519-03:00","rota":"GET /product/*","req_path":"/product/OLJCESPC7Z","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5759.556656}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:24.548263931-03:00","rota":"POST /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5994.136939}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:24.54826662-03:00","rota":"GET /","req_path":"/","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5977.571167}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:24.548588445-03:00","rota":"GET /product/*","req_path":"/product/0PUK6V6EV0","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5371.529677}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:25.54691246-03:00","rota":"GET /product/*","req_path":"/product/LS4PSXUNUM","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5507.312668}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:27.548932927-03:00","rota":"GET /product/*","req_path":"/product/0PUK6V6EV0","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5675.130352}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:28.549275631-03:00","rota":"GET /product/*","req_path":"/product/L9ECAV7KIM","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5887.306315}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:28.549352396-03:00","rota":"GET /product/*","req_path":"/product/OLJCESPC7Z","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5042.417762}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:28.54965132-03:00","rota":"GET /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5039.159404}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:30.5530007-03:00","rota":"POST /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":6003.757743}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:31.547919826-03:00","rota":"POST /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":6000.309393}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:33.548071156-03:00","rota":"GET /product/*","req_path":"/product/L9ECAV7KIM","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5729.575765}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:33.548152308-03:00","rota":"GET /","req_path":"/","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5485.571622}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:33.548174178-03:00","rota":"POST /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5997.943091}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:34.547208599-03:00","rota":"POST /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5996.522781}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:36.548109582-03:00","rota":"POST /cart/checkout","req_path":"/cart/checkout","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5991.867276}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:38.549267501-03:00","rota":"GET /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5929.936077}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:38.549336344-03:00","rota":"GET /product/*","req_path":"/product/2ZYFJ3GM2N","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5191.00533}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:38.549502994-03:00","rota":"GET /product/*","req_path":"/product/2ZYFJ3GM2N","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5836.99896}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:38.549513615-03:00","rota":"GET /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5855.05751}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:40.547329766-03:00","rota":"GET /","req_path":"/","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5712.086895}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:40.548488066-03:00","rota":"POST /cart/checkout","req_path":"/cart/checkout","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5999.247877}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:43.549894155-03:00","rota":"GET /product/*","req_path":"/product/66VCHSJNUP","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5097.2172}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:43.549901401-03:00","rota":"GET /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5983.82044}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:47.549948902-03:00","rota":"GET /product/*","req_path":"/product/6E92ZMYYFZ","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5408.205199}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:47.550870377-03:00","rota":"GET /","req_path":"/","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5512.887983}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:48.548383153-03:00","rota":"GET /product/*","req_path":"/product/OLJCESPC7Z","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5967.69207}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:51.548089366-03:00","rota":"GET /product/*","req_path":"/product/L9ECAV7KIM","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5065.921863}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:51.548190979-03:00","rota":"GET /","req_path":"/","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5993.422242}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:51.548438997-03:00","rota":"GET /product/*","req_path":"/product/LS4PSXUNUM","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5706.213422}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:52.547132046-03:00","rota":"GET /product/*","req_path":"/product/2ZYFJ3GM2N","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5133.655929}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:52.547233677-03:00","rota":"GET /product/*","req_path":"/product/1YMWWN1N4O","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5204.319648}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:53.547386967-03:00","rota":"GET /","req_path":"/","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5926.474448}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:53.548226357-03:00","rota":"POST /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5997.032514}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:56.547980486-03:00","rota":"GET /product/*","req_path":"/product/0PUK6V6EV0","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5835.531815}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:40:59.550502491-03:00","rota":"GET /","req_path":"/","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5695.81193}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:41:00.547953949-03:00","rota":"GET /product/*","req_path":"/product/66VCHSJNUP","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5451.023395}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:41:01.547133029-03:00","rota":"GET /cart","req_path":"/cart","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5455.402813}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:41:02.54741793-03:00","rota":"GET /product/*","req_path":"/product/0PUK6V6EV0","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5793.424265}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:41:02.547541141-03:00","rota":"GET /","req_path":"/","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5376.588045}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:41:04.547090913-03:00","rota":"GET /product/*","req_path":"/product/LS4PSXUNUM","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5305.223176}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:41:05.547834299-03:00","rota":"GET /product/*","req_path":"/product/LS4PSXUNUM","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5190.849525}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:41:05.54857761-03:00","rota":"GET /","req_path":"/","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5138.920733}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:41:06.546872767-03:00","rota":"GET /product/*","req_path":"/product/2ZYFJ3GM2N","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5813.745251}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:41:07.547449901-03:00","rota":"GET /product/*","req_path":"/product/0PUK6V6EV0","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5063.235277}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:41:07.547544607-03:00","rota":"GET /product/*","req_path":"/product/6E92ZMYYFZ","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5012.823384}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:41:08.548939678-03:00","rota":"GET /product/*","req_path":"/product/6E92ZMYYFZ","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5386.749117}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:41:09.548814607-03:00","rota":"GET /product/*","req_path":"/product/2ZYFJ3GM2N","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5685.226134}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:41:10.548033391-03:00","rota":"GET /product/*","req_path":"/product/1YMWWN1N4O","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5204.206934}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:41:13.549814651-03:00","rota":"GET /product/*","req_path":"/product/1YMWWN1N4O","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5234.833302}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:41:14.547528104-03:00","rota":"GET /product/*","req_path":"/product/9SIQT8TOJO","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5799.51751}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:41:15.54652194-03:00","rota":"GET /product/*","req_path":"/product/LS4PSXUNUM","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5965.736584}
+{"_tableName_":"Ultimos_Erros","time_":"2026-12-08T00:41:15.547531829-03:00","rota":"GET /product/*","req_path":"/product/L9ECAV7KIM","resp_status":500,"resp_message":"Internal Server Error","latency_ms":5095.492795}
+{"_tableName_":"Fluxo_L4_Servicos","origem":"boutique/checkoutservice","destino":"boutique/paymentservice","req_bytes_s":0,"resp_bytes_s":0,"conexoes_novas":0}
+{"_tableName_":"Fluxo_L4_Servicos","origem":"boutique/frontend","destino":"boutique/recommendationservice","req_bytes_s":0,"resp_bytes_s":0,"conexoes_novas":0}
+{"_tableName_":"Fluxo_L4_Servicos","origem":"boutique/frontend","destino":"boutique/currencyservice","req_bytes_s":127.53,"resp_bytes_s":310.0133333333333,"conexoes_novas":0}
+{"_tableName_":"Fluxo_L4_Servicos","origem":"boutique/recommendationservice","destino":"boutique/productcatalogservice","req_bytes_s":0,"resp_bytes_s":0,"conexoes_novas":0}
+{"_tableName_":"Fluxo_L4_Servicos","origem":"boutique/frontend","destino":"boutique/shippingservice","req_bytes_s":0,"resp_bytes_s":0,"conexoes_novas":0}
+{"_tableName_":"Fluxo_L4_Servicos","origem":"boutique/checkoutservice","destino":"boutique/cartservice","req_bytes_s":0,"resp_bytes_s":0,"conexoes_novas":0}
+{"_tableName_":"Fluxo_L4_Servicos","origem":"boutique/frontend","destino":"boutique/adservice","req_bytes_s":0,"resp_bytes_s":0,"conexoes_novas":0}
+{"_tableName_":"Fluxo_L4_Servicos","origem":"boutique/frontend","destino":"boutique/productcatalogservice","req_bytes_s":87.95666666666666,"resp_bytes_s":349.2966666666667,"conexoes_novas":0}
+{"_tableName_":"Fluxo_L4_Servicos","origem":"boutique/checkoutservice","destino":"boutique/currencyservice","req_bytes_s":0,"resp_bytes_s":0,"conexoes_novas":0}
+{"_tableName_":"Fluxo_L4_Servicos","origem":"boutique/frontend","destino":"boutique/cartservice","req_bytes_s":110.49666666666667,"resp_bytes_s":1433.85,"conexoes_novas":0}
+{"_tableName_":"Fluxo_L4_Servicos","origem":"boutique/checkoutservice","destino":"boutique/emailservice","req_bytes_s":0,"resp_bytes_s":0,"conexoes_novas":0}
+{"_tableName_":"Fluxo_L4_Servicos","origem":"boutique/checkoutservice","destino":"boutique/productcatalogservice","req_bytes_s":0,"resp_bytes_s":0,"conexoes_novas":0}
+{"_tableName_":"Fluxo_L4_Servicos","origem":"boutique/frontend","destino":"boutique/checkoutservice","req_bytes_s":0,"resp_bytes_s":0,"conexoes_novas":0}
+{"_tableName_":"Fluxo_L4_Servicos","origem":"boutique/checkoutservice","destino":"boutique/shippingservice","req_bytes_s":0,"resp_bytes_s":0,"conexoes_novas":0}
+{"_tableName_":"Rede_L4_Pods","pod":"boutique/checkoutservice-7d49bbcf6d-p6wdt","rx_mb":0.07956790924072266,"tx_mb":0.05831432342529297,"descartes":0,"erros":0}
+{"_tableName_":"Rede_L4_Pods","pod":"boutique/paymentservice-84f85dd6f6-qxvxd","rx_mb":0.05573272705078125,"tx_mb":0.043488502502441406,"descartes":0,"erros":0}
+{"_tableName_":"Rede_L4_Pods","pod":"boutique/loadgenerator-56d8fc9d9c-zfmqc","rx_mb":1.869882583618164,"tx_mb":0.11289215087890625,"descartes":0,"erros":0}
+{"_tableName_":"Rede_L4_Pods","pod":"boutique/emailservice-67f4cf64bd-pnsjh","rx_mb":0.1198282241821289,"tx_mb":0.09638786315917969,"descartes":0,"erros":0}
+{"_tableName_":"Rede_L4_Pods","pod":"boutique/currencyservice-65867f8946-4llbv","rx_mb":0.12847900390625,"tx_mb":0.13825607299804688,"descartes":0,"erros":0}
+{"_tableName_":"Rede_L4_Pods","pod":"boutique/shippingservice-76d5cb5d98-jqjdx","rx_mb":0.09657859802246094,"tx_mb":0.06972217559814453,"descartes":0,"erros":0}
+{"_tableName_":"Rede_L4_Pods","pod":"boutique/adservice-8556674976-488wh","rx_mb":0.042891502380371094,"tx_mb":0.03236961364746094,"descartes":0,"erros":0}
+{"_tableName_":"Rede_L4_Pods","pod":"boutique/frontend-c7c7dcbb-w5s4n","rx_mb":0.8181657791137695,"tx_mb":2.118488311767578,"descartes":0,"erros":0}
+{"_tableName_":"Rede_L4_Pods","pod":"boutique/productcatalogservice-c4f777c8-6lsgz","rx_mb":0.16005802154541016,"tx_mb":0.1782512664794922,"descartes":0,"erros":0}
+{"_tableName_":"Rede_L4_Pods","pod":"boutique/recommendationservice-5db6f498b8-5fcjs","rx_mb":0.1208639144897461,"tx_mb":0.097686767578125,"descartes":0,"erros":0}
+{"_tableName_":"Rede_L4_Pods","pod":"boutique/cartservice-5994cf459-xj46h","rx_mb":0.23467636108398438,"tx_mb":0.5911331176757812,"descartes":0,"erros":0}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:38:40-03:00","rota":"GET /cart","requisicoes":3,"erros":3,"taxa_erro_pct":100,"p99_ms":5961.041617}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:41:20-03:00","rota":"GET /product/*","requisicoes":6,"erros":6,"taxa_erro_pct":100,"p99_ms":5757.591516}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:40:10-03:00","rota":"POST /cart/checkout","requisicoes":1,"erros":1,"taxa_erro_pct":100,"p99_ms":6001.489379}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:42:20-03:00","rota":"GET /","requisicoes":2,"erros":2,"taxa_erro_pct":100,"p99_ms":5988.312418}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:38:20-03:00","rota":"GET /product/*","requisicoes":12,"erros":12,"taxa_erro_pct":100,"p99_ms":5851.93894}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:40:50-03:00","rota":"POST /cart","requisicoes":1,"erros":1,"taxa_erro_pct":100,"p99_ms":5997.032514}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:40:10-03:00","rota":"GET /cart","requisicoes":1,"erros":1,"taxa_erro_pct":100,"p99_ms":5286.274799}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:39:50-03:00","rota":"GET /product/*","requisicoes":5,"erros":5,"taxa_erro_pct":100,"p99_ms":5771.638891}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:42:00-03:00","rota":"GET /cart","requisicoes":3,"erros":3,"taxa_erro_pct":100,"p99_ms":5593.67861}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:42:10-03:00","rota":"GET /product/*","requisicoes":8,"erros":8,"taxa_erro_pct":100,"p99_ms":5877.145085}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:42:20-03:00","rota":"GET /cart","requisicoes":1,"erros":1,"taxa_erro_pct":100,"p99_ms":5172.290973}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:38:50-03:00","rota":"POST /setCurrency","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":0.466662}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:38:50-03:00","rota":"GET /","requisicoes":3,"erros":3,"taxa_erro_pct":100,"p99_ms":5956.669806}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:39:50-03:00","rota":"POST /cart","requisicoes":1,"erros":1,"taxa_erro_pct":100,"p99_ms":5997.233945}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:39:40-03:00","rota":"GET /cart","requisicoes":2,"erros":2,"taxa_erro_pct":100,"p99_ms":5661.93188}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:38:30-03:00","rota":"GET /","requisicoes":2,"erros":2,"taxa_erro_pct":100,"p99_ms":5899.361621}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:40:30-03:00","rota":"POST /cart/checkout","requisicoes":1,"erros":1,"taxa_erro_pct":100,"p99_ms":5991.867276}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:40:30-03:00","rota":"GET /cart","requisicoes":2,"erros":2,"taxa_erro_pct":100,"p99_ms":5929.936077}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:37:40-03:00","rota":"GET /cart","requisicoes":4,"erros":4,"taxa_erro_pct":100,"p99_ms":5662.643451}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:41:30-03:00","rota":"GET /","requisicoes":1,"erros":1,"taxa_erro_pct":100,"p99_ms":5486.118103}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:42:30-03:00","rota":"GET /cart","requisicoes":2,"erros":2,"taxa_erro_pct":100,"p99_ms":5717.36447}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:42:40-03:00","rota":"GET /product/*","requisicoes":2,"erros":2,"taxa_erro_pct":100,"p99_ms":5262.558711}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:38:40-03:00","rota":"POST /setCurrency","requisicoes":2,"erros":0,"taxa_erro_pct":0,"p99_ms":2.582904}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:42:30-03:00","rota":"GET /product/*","requisicoes":4,"erros":4,"taxa_erro_pct":100,"p99_ms":5862.397454}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:37:40-03:00","rota":"GET /product/*","requisicoes":2,"erros":2,"taxa_erro_pct":100,"p99_ms":5228.189466}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:39:10-03:00","rota":"POST /setCurrency","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":1.918638}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:41:00-03:00","rota":"GET /product/*","requisicoes":9,"erros":9,"taxa_erro_pct":100,"p99_ms":5813.745251}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:42:40-03:00","rota":"GET /cart","requisicoes":2,"erros":2,"taxa_erro_pct":100,"p99_ms":5744.707723}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:40:40-03:00","rota":"POST /setCurrency","requisicoes":2,"erros":0,"taxa_erro_pct":0,"p99_ms":1.736157}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:37:50-03:00","rota":"GET /cart","requisicoes":2,"erros":2,"taxa_erro_pct":100,"p99_ms":5394.767785}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:40:30-03:00","rota":"GET /","requisicoes":1,"erros":1,"taxa_erro_pct":100,"p99_ms":5485.571622}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:40:20-03:00","rota":"GET /product/*","requisicoes":8,"erros":8,"taxa_erro_pct":100,"p99_ms":5887.306315}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:42:20-03:00","rota":"POST /setCurrency","requisicoes":2,"erros":0,"taxa_erro_pct":0,"p99_ms":1.095831}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:39:10-03:00","rota":"POST /cart","requisicoes":1,"erros":1,"taxa_erro_pct":100,"p99_ms":5998.15011}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:38:40-03:00","rota":"GET /product/*","requisicoes":5,"erros":5,"taxa_erro_pct":100,"p99_ms":5949.923494}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:38:10-03:00","rota":"GET /product/*","requisicoes":6,"erros":6,"taxa_erro_pct":100,"p99_ms":5982.247947}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:41:20-03:00","rota":"POST /cart","requisicoes":3,"erros":3,"taxa_erro_pct":100,"p99_ms":6004.703219}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:39:20-03:00","rota":"GET /product/*","requisicoes":6,"erros":6,"taxa_erro_pct":100,"p99_ms":5946.475457}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:39:30-03:00","rota":"POST /setCurrency","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":0.726478}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:38:00-03:00","rota":"GET /product/*","requisicoes":5,"erros":5,"taxa_erro_pct":100,"p99_ms":5814.326955}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:40:40-03:00","rota":"GET /product/*","requisicoes":3,"erros":3,"taxa_erro_pct":100,"p99_ms":5967.69207}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:40:00-03:00","rota":"POST /cart","requisicoes":3,"erros":3,"taxa_erro_pct":100,"p99_ms":6002.758215}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:38:20-03:00","rota":"POST /setCurrency","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":2.856824}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:39:20-03:00","rota":"GET /cart","requisicoes":2,"erros":2,"taxa_erro_pct":100,"p99_ms":5570.767424}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:39:00-03:00","rota":"GET /cart","requisicoes":2,"erros":2,"taxa_erro_pct":100,"p99_ms":5542.914551}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:39:10-03:00","rota":"GET /","requisicoes":2,"erros":2,"taxa_erro_pct":100,"p99_ms":5985.03872}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:40:10-03:00","rota":"POST /setCurrency","requisicoes":2,"erros":0,"taxa_erro_pct":0,"p99_ms":1.043274}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:40:20-03:00","rota":"GET /","requisicoes":1,"erros":1,"taxa_erro_pct":100,"p99_ms":5977.571167}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:42:00-03:00","rota":"GET /product/*","requisicoes":5,"erros":5,"taxa_erro_pct":100,"p99_ms":5797.867803}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:39:00-03:00","rota":"POST /setCurrency","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":0.928561}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:42:20-03:00","rota":"GET /product/*","requisicoes":3,"erros":3,"taxa_erro_pct":100,"p99_ms":5768.685686}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:39:30-03:00","rota":"GET /product/*","requisicoes":3,"erros":3,"taxa_erro_pct":100,"p99_ms":5975.860703}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:41:20-03:00","rota":"GET /cart","requisicoes":1,"erros":1,"taxa_erro_pct":100,"p99_ms":5393.089391}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:40:30-03:00","rota":"POST /setCurrency","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":0.500188}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:40:40-03:00","rota":"GET /","requisicoes":2,"erros":2,"taxa_erro_pct":100,"p99_ms":5712.086895}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:40:40-03:00","rota":"GET /cart","requisicoes":1,"erros":1,"taxa_erro_pct":100,"p99_ms":5983.82044}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:41:40-03:00","rota":"GET /cart","requisicoes":1,"erros":1,"taxa_erro_pct":100,"p99_ms":5007.006817}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:38:10-03:00","rota":"GET /cart","requisicoes":1,"erros":1,"taxa_erro_pct":100,"p99_ms":5771.141769}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:40:40-03:00","rota":"POST /cart/checkout","requisicoes":1,"erros":1,"taxa_erro_pct":100,"p99_ms":5999.247877}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:42:00-03:00","rota":"POST /cart","requisicoes":2,"erros":2,"taxa_erro_pct":100,"p99_ms":5999.961913}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:40:00-03:00","rota":"GET /cart","requisicoes":2,"erros":2,"taxa_erro_pct":100,"p99_ms":5688.423132}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:40:10-03:00","rota":"GET /product/*","requisicoes":4,"erros":4,"taxa_erro_pct":100,"p99_ms":5879.16447}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:38:50-03:00","rota":"GET /product/*","requisicoes":4,"erros":4,"taxa_erro_pct":100,"p99_ms":5874.747273}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:39:50-03:00","rota":"GET /","requisicoes":1,"erros":1,"taxa_erro_pct":100,"p99_ms":5521.433728}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:41:40-03:00","rota":"GET /product/*","requisicoes":6,"erros":6,"taxa_erro_pct":100,"p99_ms":5822.378867}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:42:10-03:00","rota":"POST /setCurrency","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":4.732894}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:41:20-03:00","rota":"POST /setCurrency","requisicoes":2,"erros":0,"taxa_erro_pct":0,"p99_ms":2.591051}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:41:50-03:00","rota":"GET /product/*","requisicoes":6,"erros":6,"taxa_erro_pct":100,"p99_ms":5699.150694}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:41:40-03:00","rota":"POST /cart","requisicoes":2,"erros":2,"taxa_erro_pct":100,"p99_ms":6004.903386}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:42:10-03:00","rota":"POST /cart","requisicoes":1,"erros":1,"taxa_erro_pct":100,"p99_ms":5997.259893}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:40:00-03:00","rota":"GET /product/*","requisicoes":7,"erros":7,"taxa_erro_pct":100,"p99_ms":5753.596685}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:40:20-03:00","rota":"GET /cart","requisicoes":1,"erros":1,"taxa_erro_pct":100,"p99_ms":5039.159404}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:40:50-03:00","rota":"POST /setCurrency","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":1.084081}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:40:20-03:00","rota":"POST /cart","requisicoes":1,"erros":1,"taxa_erro_pct":100,"p99_ms":5994.136939}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:38:20-03:00","rota":"GET /cart","requisicoes":1,"erros":1,"taxa_erro_pct":100,"p99_ms":5446.077988}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:38:10-03:00","rota":"POST /cart/checkout","requisicoes":1,"erros":1,"taxa_erro_pct":100,"p99_ms":6002.240195}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:40:50-03:00","rota":"GET /product/*","requisicoes":5,"erros":5,"taxa_erro_pct":100,"p99_ms":5835.531815}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:39:10-03:00","rota":"GET /product/*","requisicoes":5,"erros":5,"taxa_erro_pct":100,"p99_ms":5971.507157}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:39:30-03:00","rota":"GET /cart","requisicoes":3,"erros":3,"taxa_erro_pct":100,"p99_ms":5988.076358}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:39:20-03:00","rota":"GET /","requisicoes":1,"erros":1,"taxa_erro_pct":100,"p99_ms":5689.652733}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:38:00-03:00","rota":"GET /cart","requisicoes":2,"erros":2,"taxa_erro_pct":100,"p99_ms":5633.177333}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:38:40-03:00","rota":"GET /","requisicoes":1,"erros":1,"taxa_erro_pct":100,"p99_ms":5389.204736}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:41:30-03:00","rota":"POST /cart","requisicoes":2,"erros":2,"taxa_erro_pct":100,"p99_ms":5998.915879}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:42:20-03:00","rota":"POST /cart/checkout","requisicoes":2,"erros":2,"taxa_erro_pct":100,"p99_ms":5999.734833}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:41:20-03:00","rota":"GET /","requisicoes":1,"erros":1,"taxa_erro_pct":100,"p99_ms":5609.050606}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:38:50-03:00","rota":"GET /cart","requisicoes":1,"erros":1,"taxa_erro_pct":100,"p99_ms":5278.409716}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:41:30-03:00","rota":"GET /cart","requisicoes":3,"erros":3,"taxa_erro_pct":100,"p99_ms":5823.877489}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:39:00-03:00","rota":"GET /product/*","requisicoes":8,"erros":8,"taxa_erro_pct":100,"p99_ms":5960.21267}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:40:00-03:00","rota":"POST /setCurrency","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":2.165163}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:40:10-03:00","rota":"GET /","requisicoes":2,"erros":2,"taxa_erro_pct":100,"p99_ms":5955.434884}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:41:40-03:00","rota":"GET /","requisicoes":1,"erros":1,"taxa_erro_pct":100,"p99_ms":5571.961673}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:38:40-03:00","rota":"POST /cart","requisicoes":1,"erros":1,"taxa_erro_pct":100,"p99_ms":6009.148192}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:40:20-03:00","rota":"POST /setCurrency","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":0.638503}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:41:50-03:00","rota":"GET /cart","requisicoes":1,"erros":1,"taxa_erro_pct":100,"p99_ms":5499.375474}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:41:00-03:00","rota":"GET /","requisicoes":2,"erros":2,"taxa_erro_pct":100,"p99_ms":5376.588045}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:38:30-03:00","rota":"POST /setCurrency","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":4.462688}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:38:30-03:00","rota":"GET /product/*","requisicoes":5,"erros":5,"taxa_erro_pct":100,"p99_ms":5635.318874}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:42:30-03:00","rota":"GET /","requisicoes":2,"erros":2,"taxa_erro_pct":100,"p99_ms":5661.658642}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:41:40-03:00","rota":"POST /setCurrency","requisicoes":1,"erros":0,"taxa_erro_pct":0,"p99_ms":1.939391}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:40:30-03:00","rota":"GET /product/*","requisicoes":3,"erros":3,"taxa_erro_pct":100,"p99_ms":5836.99896}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:41:00-03:00","rota":"GET /cart","requisicoes":1,"erros":1,"taxa_erro_pct":100,"p99_ms":5455.402813}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:39:40-03:00","rota":"GET /","requisicoes":1,"erros":1,"taxa_erro_pct":100,"p99_ms":5448.225998}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:41:10-03:00","rota":"GET /product/*","requisicoes":9,"erros":9,"taxa_erro_pct":100,"p99_ms":5965.736584}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:39:00-03:00","rota":"POST /cart","requisicoes":1,"erros":1,"taxa_erro_pct":100,"p99_ms":5999.846095}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:40:50-03:00","rota":"GET /","requisicoes":3,"erros":3,"taxa_erro_pct":100,"p99_ms":5993.422242}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:42:40-03:00","rota":"POST /cart","requisicoes":1,"erros":1,"taxa_erro_pct":100,"p99_ms":6000.314793}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:38:10-03:00","rota":"POST /cart","requisicoes":1,"erros":1,"taxa_erro_pct":100,"p99_ms":5999.045651}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:39:50-03:00","rota":"GET /cart","requisicoes":1,"erros":1,"taxa_erro_pct":100,"p99_ms":5514.454136}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:40:30-03:00","rota":"POST /cart","requisicoes":4,"erros":4,"taxa_erro_pct":100,"p99_ms":6003.757743}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:40:10-03:00","rota":"POST /cart","requisicoes":3,"erros":3,"taxa_erro_pct":100,"p99_ms":6001.361289}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:39:40-03:00","rota":"GET /product/*","requisicoes":6,"erros":6,"taxa_erro_pct":100,"p99_ms":5985.775014}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:37:50-03:00","rota":"GET /product/*","requisicoes":7,"erros":7,"taxa_erro_pct":100,"p99_ms":5987.28047}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:42:10-03:00","rota":"GET /cart","requisicoes":1,"erros":1,"taxa_erro_pct":100,"p99_ms":5703.160995}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:42:20-03:00","rota":"POST /cart","requisicoes":3,"erros":3,"taxa_erro_pct":100,"p99_ms":6000.362157}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:41:30-03:00","rota":"GET /product/*","requisicoes":4,"erros":4,"taxa_erro_pct":100,"p99_ms":5770.429297}
+{"_tableName_":"Serie_Temporal_10s","timestamp":"2026-12-08T00:38:00-03:00","rota":"POST /cart","requisicoes":2,"erros":2,"taxa_erro_pct":100,"p99_ms":5999.726286}
+{"_tableName_":"Ranking_Rotas_Frontend","rota":"GET /cart","score_risco":798.8076358000001,"requisicoes":47,"rps":0.15666666666666668,"erros":47,"taxa_erro_pct":100,"p50_ms":5499.375474,"p90_ms":5848.8215058000005,"p99_ms":5988.076358}
+{"_tableName_":"Ranking_Rotas_Frontend","rota":"POST /cart","score_risco":800.9148192,"requisicoes":33,"rps":0.11,"erros":33,"taxa_erro_pct":100,"p50_ms":5998.979312,"p90_ms":6003.9468382,"p99_ms":6009.148192}
+{"_tableName_":"Ranking_Rotas_Frontend","rota":"POST /setCurrency","score_risco":0.47328939999999997,"requisicoes":22,"rps":0.07333333333333333,"erros":0,"taxa_erro_pct":0,"p50_ms":1.1656425,"p90_ms":3.3385832000000013,"p99_ms":4.732894}
+{"_tableName_":"Ranking_Rotas_Frontend","rota":"POST /cart/checkout","score_risco":800.2240195,"requisicoes":6,"rps":0.02,"erros":6,"taxa_erro_pct":100,"p50_ms":5999.491355,"p90_ms":6002.165113399999,"p99_ms":6002.240195}
+{"_tableName_":"Ranking_Rotas_Frontend","rota":"GET /product/*","score_risco":798.503432993,"requisicoes":171,"rps":0.57,"erros":171,"taxa_erro_pct":100,"p50_ms":5449.462416,"p90_ms":5867.3373816,"p99_ms":5985.03432993}
+{"_tableName_":"Ranking_Rotas_Frontend","rota":"GET /","score_risco":799.3422241999999,"requisicoes":29,"rps":0.09666666666666666,"erros":29,"taxa_erro_pct":100,"p50_ms":5661.658642,"p90_ms":5982.0516988,"p99_ms":5993.422242}
